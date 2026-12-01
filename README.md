@@ -1,9 +1,26 @@
-- 👋 Hi, I’m @rizalaslams
-- 👀 I’m interested in u
-- 🌱 I’m currently learning life
-- 📫 How to reach me me@rizal.info
+# Hi, I'm Rizal Aslam 👋
 
-<!---
-rizalaslams/rizalaslams is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Full-stack Developer | Software Engineer
+
+I build web applications, backend systems, and practical digital solutions.
+
+### Tech Stack
+
+- **Frontend:** Next.js, React, TypeScript
+- **Backend:** Laravel, Hono, Rust
+- **Database:** PostgreSQL, MySQL
+- **Infrastructure:** Linux, Docker, Cloudflare
+
+### Currently Exploring
+
+- AI & Local LLM
+- System Architecture
+- Open Source Projects
+
+### Connect
+
+- GitHub: [@Aslamsina](https://github.com/rizalaslams)
+
+---
+
+*"Building things that matter."*
