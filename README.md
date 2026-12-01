@@ -19,7 +19,7 @@ I build web applications, backend systems, and practical digital solutions.
 
 ### Connect
 
-- GitHub: [@Aslamsina](https://github.com/rizalaslams)
+- GitHub: [@rizalaslams](https://github.com/rizalaslams)
 
 ---
 
